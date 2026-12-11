@@ -1,0 +1,16 @@
+breaking change:
+- title: Moved plugin modules to classes.
+  description: |
+    Moved all plugins from modules to classes.
+  files:
+    deleted:
+    - ''
+    moved:
+    - '/plugins/modules to /plugins/classes'
+    added:
+    - ''
+    modified:
+    - ''
+  date:
+    start: 2026-09-18
+    finish: 2026-09-19
