@@ -3,7 +3,7 @@
 
 #######################################################################################
 #######################################################################################
-# Start basic pytest imports
+# Start basic pytest imports v1.1
 # These can be copied as is between repositories and provide the basic pytest-based
 # integration test functionality required by all repositories.
 #######################################################################################
@@ -28,14 +28,14 @@ from tests.integration_tests.test_integration import (
 )
 
 #######################################################################################
-# End basic pytest imports
+# End basic pytest imports v1.1
 # Copied as is between repos
 #######################################################################################
 #######################################################################################
 
 #######################################################################################
 #######################################################################################
-# Start repo specific pytest functionality
+# Start repo specific pytest functionality v1.1
 # These cannot be copied as is between repositories
 #######################################################################################
 
@@ -44,14 +44,9 @@ base_integ_test_calls = [
     "$repopath/tests/scripts/abi_aws.sh",
 ]
 
-# Exhaustive test of all remaining functionality in this repo (excluding base test).
+# Exhaustive test of all remaining functionality in this repo (excluding base+lint).
 full_integ_test_calls = [
-    "$geoips_repopath/tests/utils/check_code.sh all $repopath",
-    "$geoips_repopath/docs/build_docs.sh $repopath $pkgname html_only",
-    (
-        "$repopath/tests/scripts/Example-Unsectored-Xarray-Dict-"
-        "to-Algorithm-to-Output-Format-Product.sh"
-    ),
+    "$repopath/tests/scripts/Example-Unsectored-Xarray-Dict-to-Algorithm-to-Output-Format-Product.sh"  # noqa: E501
 ]
 
 
@@ -81,14 +76,14 @@ def setup_environment():
 
 
 #######################################################################################
-# End repo specific pytest functionality
+# End repo specific pytest functionality v1.1
 # Not copied as is between repos
 #######################################################################################
 #######################################################################################
 
 #######################################################################################
 #######################################################################################
-# Start basic pytest functions
+# Start basic pytest functions v1.1
 # These can be copied as is between repositories and provide the basic pytest-based
 # integration test functionality required by all repositories.
 #######################################################################################
@@ -187,7 +182,7 @@ def test_integ_validation_script(base_setup: None, script: str):  # noqa: F811
 
 
 #######################################################################################
-# End basic pytest functions
+# End basic pytest functions v1.1
 # Copied as is between repos
 #######################################################################################
 #######################################################################################
